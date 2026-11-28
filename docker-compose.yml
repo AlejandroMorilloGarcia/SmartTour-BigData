@@ -19,7 +19,7 @@ services:
     depends_on:
       - postgres
   postgres:
-    image: postgres:17
+    image: postgis/postgis:17-3.7
     container_name: smarttour-postgres
     ports:
       - "5432:5432"
