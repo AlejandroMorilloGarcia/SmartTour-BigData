@@ -1,0 +1,264 @@
+oficina_key,id_oficina,nombre,provincia,localidad,tipo
+1,1,Oficina de Turismo de La Adrada,Ávila,La Adrada,Información
+2,2,Punto de información turística Museo Histórico Castillo de La Adrada,Ávila,La Adrada,
+3,3,Oficina de Turismo de El Arenal,Ávila,El Arenal,Información
+4,4,Oficina de Turismo de Arenas de San Pedro,Ávila,Arenas de San Pedro,Información
+5,5,Oficina de Turismo de Arévalo,Ávila,Arévalo,Información
+6,6,Centro de Recepción de Visitantes de Ávila,Ávila,Ávila,Información
+7,7,Oficina de Información Turística de Ávila,Ávila,Ávila,
+8,8,Oficina de Turismo de El Barco de Ávila,Ávila,El Barco de Ávila,Información
+9,9,Oficina de Turismo de Burgohondo,Ávila,Burgohondo,Información
+10,10,Oficina de Turismo de Candeleda,Ávila,Candeleda,Información
+11,11,Oficina de Turismo de Cebreros,Ávila,Cebreros,Información
+12,12,Oficina de Turismo de Hoyos del Espino,Ávila,Hoyos del Espino,Información
+13,13,Oficina de Turismo de Madrigal de las Altas Torres,Ávila,Madrigal de las Altas Torres,Información
+14,14,Oficina de Turismo de Mombeltrán,Ávila,Mombeltrán,Información
+15,15,Oficina de Turismo de Navaluenga,Ávila,Navaluenga,Información
+16,16,Oficina de Turismo de Navarredonda,Ávila,Navarredonda de Gredos,Información
+17,17,Oficina de Turismo de Navas del Marqués,Ávila,Las Navas del Marqués,Información
+18,18,Oficina de Turismo de Pedro Bernardo,Ávila,Pedro Bernardo,Información
+19,19,Oficina de Turismo de Peguerinos,Ávila,Peguerinos,Información
+20,20,Oficina de Turismo de Piedrahita,Ávila,Piedrahíta,Información
+21,21,Oficina de Turismo de Piedralaves,Ávila,Piedralaves,Información
+22,22,Oficina de Turismo de Santa María del Berrocal,Ávila,Santa María del Berrocal,Información
+23,23,Oficina de Turismo de Sotillo de La Adrada,Ávila,Sotillo de la Adrada,Información
+24,24,Oficina de Turismo de El Tiemblo,Ávila,El Tiemblo,Información
+25,25,Centro de Visitantes - Oficina de Turismo de Aranda de Duero,Burgos,Aranda de Duero,Información
+26,26,Oficina de Turismo de Atapuerca,Burgos,Atapuerca,Información
+27,27,Oficina de Turismo Municipal de Belorado,Burgos,Belorado,Información
+28,28,Oficina de Turismo Municipal de Briviesca,Burgos,Briviesca,Información
+29,29,CITUR (Centro de Recepción de Visitantes) de Burgos,Burgos,Burgos,Información
+30,30,Oficina de Información Turística de Burgos,Burgos,Burgos,
+31,31,Oficina de Turismo de Caleruega,Burgos,Caleruega,Información
+32,32,Oficina de Turismo Municipal de Castrojeriz,Burgos,Castrojeriz,Información
+33,33,Oficina de Turismo Municipal de Covarrubias,Burgos,Covarrubias,Información
+34,34,Oficina de Turismo Municipal de Espinosa de los Monteros,Burgos,Espinosa de los Monteros,Información
+35,35,Oficina de Turismo Municipal de Frías,Burgos,Frías,Información
+36,36,Oficina de Turismo de la Mancomunidad Ruta del Vino,Burgos,La Horra,Información
+37,37,Oficina de Turismo Municipal de Lerma,Burgos,Lerma,Información
+38,38,Oficina de Turismo de Medina de Pomar,Burgos,Medina de Pomar,Información
+39,39,Oficina de Turismo Municipal de Melgar de Fernamental,Burgos,Melgar de Fernamental,Información
+40,40,CIMA (Centro de Interpretación de Miranda Antigua),Burgos,Miranda de Ebro,Información
+41,41,Oficina de Turismo Municipal de Miranda de Ebro,Burgos,Miranda de Ebro,
+42,42,Oficina de Turismo Municipal de Oña,Burgos,Oña,Información
+43,43,Oficina de Turismo Orbaneja del Castillo,Burgos,Orbaneja del Castillo (Valle de Sedano),Información
+44,44,Oficina de Turismo Municipal de Peñaranda de Duero,Burgos,Peñaranda de Duero,Información
+45,45,Oficina de Turismo Municipal de Poza de la Sal,Burgos,Poza de la Sal,Información
+46,46,Oficina de Turismo Municipal de Valle de Tobalina,Burgos,Quintana Martín Galindez (Valle de Tobalina),Información
+47,47,Oficina de Turismo Municipal de Quintanar de la Sierra,Burgos,Quintanar de la Sierra,Información
+48,48,Caseta de Información Municipal de Redecilla del Camino,Burgos,Redecilla del Camino,Información
+49,49,Oficina de Turismo Municipal de Roa,Burgos,Roa,Información
+50,50,Oficina de Turismo Municipal de Salas de los Infantes,Burgos,Salas de los Infantes,Información
+51,51,Oficina de Turismo Municipal de Sasamón,Burgos,Sasamón,Información
+52,52,Oficina de Turismo Municipal de Sedano,Burgos,Sedano (Valle de Sedano),Información
+53,53,Oficina de Turismo Municipal de Villadiego,Burgos,Villadiego,Información
+54,54,Oficina de Turismo de Villarcayo Merindad de Castilla la Vieja,Burgos,Villarcayo (Villarcayo de Merindad de Castilla la Vieja),Información
+55,55,Oficina de Turismo Municipal de Villasana de Mena,Burgos,Villasana de Mena (Valle de Mena),Información
+56,56,Oficina de Turismo Municipal de Alija del Infantado,León,Alija del Infantado,Información
+57,57,Oficina de Turismo Municipal de Astorga,León,Astorga,Información
+58,58,Oficina de Turismo Municipal de La Bañeza,León,La Bañeza,Información
+59,59,Oficina de Turismo Municipal de Barrios de Luna,León,Los Barrios de Luna,Información
+60,60,Oficina de Turismo Municipal de Bembibre,León,Bembibre,Información
+61,61,Oficina de Turismo Municipal de Boca de Huérgano,León,Boca de Huérgano,Información
+62,62,Oficina de Turismo Municipal de Boñar,León,Boñar,Información
+63,63,Oficina de Turismo de Borrenes,León,Borrenes,Información
+64,64,Oficina de Turismo de El Burgo Ranero,León,El Burgo Ranero,Información
+65,65,Oficina de Turismo Municipal de Cacabelos,León,Cacabelos,Información
+66,66,Oficina de Turismo de Camponaraya,León,Camponaraya,Información
+67,67,Oficina de Turismo Municipal de Valle de Ancares,León,Candín,Información
+68,68,Oficina de Turismo de Carracedelo,León,Carracedelo,Información
+69,69,Oficina de Turismo de Castrillo de Cabrera,León,Castrillo de Cabrera,Información
+70,70,Oficina de Turismo de Castrocontrigo,León,Castrocontrigo,Información
+71,71,Oficina de Turismo de Cistierna,León,Cistierna,Información
+72,72,Oficina de Turismo de Corullón,León,Corullón,Información
+73,73,Oficina de Turismo Municipal de Fabero,León,Fabero,Información
+74,74,Oficina de Turismo de Gordoncillo,León,Gordoncillo,Información
+75,75,Oficina de Turismo Municipal de Gradefes,León,Gradefes,Información
+76,76,Oficina de Turismo de Grajal de Campos,León,Grajal de Campos,Información
+77,77,Oficina de Información Turística de León,León,León,Información
+78,78,Oficina de Turismo de Valdelugueros,León,Lugueros (Valdelugueros),Información
+79,79,Oficina de Turismo Municipal de Mansillas de las Mulas,León,Mansilla de las Mulas,Información
+80,80,Centro de recepción de visitantes de Las Médulas,León,Las Médulas (Carucedo),Información
+81,81,Oficina de Turismo Municipal de Molinaseca,León,Molinaseca,Información
+82,82,Oficina de Turismo de Murias de Paredes,León,Murias de Paredes,Información
+83,83,Oficina de Turismo de Nogarejas,León,Nogarejas (Castrocontrigo),Información
+84,84,Oficina Municipal de Turismo de Palacios del Sil,León,Palacios del Sil,Información
+85,85,Oficina de Turismo Municipal de Peranzanes,León,Peranzanes,Información
+86,86,Oficina de Turismo de La Pola de Gordón,León,La Pola de Gordón,Información
+87,87,Oficina de Turismo Municipal de Ponferrada,León,Ponferrada,Información
+88,88,Centro de Visitantes de Posada de Valdeón,León,Posada de Valdeón,Información
+89,89,Oficina de Turismo de Posada de Valdeón,León,Posada de Valdeón,
+90,90,Oficina de información turística del Parque Nacional de Picos de Europa,León,Posada de Valdeón,
+91,91,Oficina de Turismo de Priaranza del Bierzo,León,Priaranza del Bierzo,Información
+92,92,Oficina de Turismo de Prioro,León,Prioro,Información
+93,93,Oficina de Turismo Municipal de Puebla de Lillo,León,Puebla de Lillo,Información
+94,94,Oficina de Turismo de Riaño,León,Riaño,Información
+95,95,Oficina de Turismo de Riello,León,Riello,Información
+96,96,Oficina de Turismo Municipal de La Robla,León,La Robla,Información
+97,97,Oficina de Turismo Municipal de Sahagún,León,Sahagún,Información
+98,98,Oficina de Turismo Municipal de San Emiliano,León,San Emiliano,Información
+99,99,Oficina de Turismo de Santa Colomba de Somoza,León,Santa Colomba de Somoza,Información
+100,100,Oficina de Turismo de Truchas,León,Truchas,Información
+101,101,Oficina de Turismo de Valderas,León,Valderas,Información
+102,102,Oficina de Turismo Municipal de Valencia de Don Juan,León,Valencia de Don Juan,Información
+103,103,Oficina de Turismo Municipal de Vega de Espinareda,León,Vega de Espinareda,Información
+104,104,Oficina de Turismo Municipal de Villablino,León,Villablino,Información
+105,105,Oficina de Turismo de Villadangos del Páramo,León,Villadangos del Páramo,Información
+106,106,Oficina de Turismo Municipal de Villafranca del Bierzo,León,Villafranca del Bierzo,Información
+107,107,Oficina de Turismo de Villamanín,León,Villamanín (Municipio),Información
+108,108,Oficina de Turismo de Mansilla Mayor,León,Villaverde de Sandoval (Mansilla Mayor),Información
+109,109,Oficina de Turismo de La Virgen del Camino,León,La Virgen del Camino (Valverde de la Virgen),Información
+110,110,Oficina de información Turística de Castilla y León en Madrid,Madrid,Madrid,Información
+111,111,Oficina de Turismo Municipal y CIT. de Aguilar de Campoo,Palencia,Aguilar de Campoo,Información
+112,112,Oficina de Turismo CIT Alar del Rey,Palencia,Alar del Rey,Información
+113,113,"Oficina de turismo municipal de Alar del Rey, Centro de recepción de visitantes del Canal de Castilla",Palencia,Alar del Rey,
+114,114,Oficina Municipal de Turismo de Ampudia,Palencia,Ampudia,Información
+115,115,Oficina Municipal de Turismo de Astudillo,Palencia,Astudillo,Información
+116,116,Oficina de Turismo de Baltanás,Palencia,Baltanás,Información
+117,117,Oficina de Turismo Municipal y C.I.T. de Barruelo de Santullán,Palencia,Barruelo de Santullán,Información
+118,118,C.I.T. Camino de Santiago,Palencia,Carrión de los Condes,Información
+119,119,Oficina Municipal de Turismo de Carrión de los Condes,Palencia,Carrión de los Condes,
+120,120,Oficina Comarcal de Turismo de Cervera de Pisuerga,Palencia,Cervera de Pisuerga,Información
+121,121,Oficina Municipal de Turismo de Dueñas,Palencia,Dueñas,Información
+122,122,Centro de Iniciativas Turísticas de Frómista,Palencia,Frómista,Información
+123,123,Oficina Municipal de Turismo de Frómista,Palencia,Frómista,
+124,124,Oficina Municipal de Turismo de Fuentes de Nava,Palencia,Fuentes de Nava,Información
+125,125,Oficina Municipal de Turismo de Guardo,Palencia,Guardo,Información
+126,126,Oficina de Turismo y C.I.T. de Herrera de Pisuerga,Palencia,Herrera de Pisuerga,Información
+127,127,Oficina Comarcal de Turismo y C.I.T. Villas del Bajo Carrión y Ucieza,Palencia,Monzón de Campos,Información
+128,128,Oficina de Información Turística de Palencia,Palencia,Palencia,Información
+129,129,Oficina de Turismo de Paredes de Nava,Palencia,Paredes de Nava,Información
+130,130,Oficina Municipal de Turismo de Saldaña,Palencia,Saldaña,Información
+131,131,"C.I.T. Naturaleza ""Alto Carrión""",Palencia,Velilla del Río Carrión,Información
+132,132,Oficina de Turismo Municipal de Velilla,Palencia,Velilla del Río Carrión,
+133,133,Oficina de Turismo Municipal de Alba de Tormes,Salamanca,Alba de Tormes,Información
+134,134,Oficina de Turismo Municipal de la Alberca,Salamanca,La Alberca,Información
+135,135,Oficina de Turismo Municipal de Aldeadávila de la Ribera,Salamanca,Aldeadávila de la Ribera,Información
+136,136,Oficina de Turismo Municipal de Barruecopardo,Salamanca,Barruecopardo,Información
+137,137,Oficina de Turismo Municipal de Béjar,Salamanca,Béjar,Información
+138,138,Oficina de Turismo Municipal de Candelario,Salamanca,Candelario,Información
+139,139,Oficina Municipal de Turismo de Ciudad Rodrigo,Salamanca,Ciudad Rodrigo,Información
+140,140,Oficina de Turismo en La Fregeneda,Salamanca,La Fregeneda,Información
+141,141,Oficina de Turismo Municipal de Guijuelo,Salamanca,Guijuelo,Información
+142,142,Oficina de Turismo Municipal de Guijuelo (Museo de Industria Chacinero),Salamanca,Guijuelo,
+143,143,Oficina de Turismo Municipal de Ledesma,Salamanca,Ledesma,Información
+144,144,Oficina de Turismo Municipal de Linares de Riofrío,Salamanca,Linares de Riofrío,Información
+145,145,Centro de Visitantes de Lumbrales,Salamanca,Lumbrales,Información
+146,146,Oficina de Turismo Municipal de Macotera,Salamanca,Macotera,Información
+147,147,Oficina de Turismo Municipal de Miranda del Castañar,Salamanca,Miranda del Castañar,Información
+148,148,Oficina de Turismo Sierra de Francia de Mogarraz,Salamanca,Mogarraz,Información
+149,149,Oficina de Turismo de Peñaranda de Bracamonte,Salamanca,Peñaranda de Bracamonte,Información
+150,150,Oficina Integrada de Turismo de la Junta de Castilla y León y Ayuntamiento de Salamanca,Salamanca,Salamanca,Información
+151,151,Oficina Transfronteriza de Saucelle,Salamanca,Salto de Saucelle (Saucelle),Información
+152,152,Oficina de Turismo de San Esteban de la Sierra,Salamanca,San Esteban de la Sierra,Información
+153,153,Oficina de Turismo Municipal de San Felices de los Gallegos,Salamanca,San Felices de los Gallegos,Información
+154,154,Oficina de Turismo Municipal de Trabanca,Salamanca,Trabanca,Información
+155,155,Oficina de Turismo de Villarino,Salamanca,Villarino de los Aires,Información
+156,156,Oficina de Turismo Municipal de Vilvestre,Salamanca,Vilvestre,Información
+157,157,Oficina de Turismo de Vitigudino,Salamanca,Vitigudino,Información
+158,158,Oficina de Turismo de Aguilafuente,Segovia,Aguilafuente,Información
+159,159,Oficina Municipal de Turismo de Ayllón,Segovia,Ayllón,Información
+160,160,Oficina de Turismo de Cantalejo,Segovia,Cantalejo,Información
+161,161,Oficina de Turismo de Coca,Segovia,Coca,Información
+162,162,Oficina Municipal de Turismo de Cuéllar,Segovia,Cuéllar,Información
+163,163,Oficina Municipal de Turismo de El Espinar,Segovia,El Espinar,Información
+164,164,Oficina Municipal de Turismo de Maderuelo,Segovia,Maderuelo,Información
+165,165,Oficina de Turismo de Martín Muñoz de las Posadas,Segovia,Martín Muñoz de las Posadas,Información
+166,166,Oficina de Turismo de Navafría,Segovia,Navafría,Información
+167,167,Oficina Municipal de Turismo de Pedraza,Segovia,Pedraza,Información
+168,168,Oficina de Turismo de Prádena,Segovia,Prádena,Información
+169,169,Oficina Municipal de Turismo de Riaza,Segovia,Riaza,Información
+170,170,Oficina Municipal de Turismo del Real Sitio de San Ildefonso,Segovia,San Ildefonso o la Granja (San Ildefonso),Información
+171,171,Oficina de Turismo de Santa María La Real de Nieva,Segovia,Santa María la Real de Nieva,Información
+172,172,Centro de Recepción de Visitantes de Segovia,Segovia,Segovia,Información
+173,173,Prodestur,Segovia,Segovia,
+174,174,Oficina Municipal de Turismo de Sepúlveda,Segovia,Sepúlveda,Información
+175,175,Oficina de Turismo de Turégano,Segovia,Turégano,Información
+176,176,Oficina de turismo de Villacastín,Segovia,Villacastín,Información
+177,177,Oficina de Turismo de Ágreda,Soria,Ágreda,Información
+178,178,Oficina de Turismo de Almazán,Soria,Almazán,Información
+179,179,Oficina de Turismo de Berlanga de Duero,Soria,Berlanga de Duero,Información
+180,180,Oficina de Turismo del Burgo de Osma,Soria,El Burgo de Osma (Burgo de Osma- Ciudad de Osma),Información
+181,181,Oficina de Turismo de Garray,Soria,Garray,Información
+182,182,Oficina de Turismo de Medinaceli,Soria,Medinaceli,Información
+183,183,Oficina de Turismo de San Esteban de Gormaz,Soria,San Esteban de Gormaz,Información
+184,184,Oficina de Turismo de San Leonardo de Yagüe,Soria,San Leonardo de Yagüe,Información
+185,185,Oficina de Turismo de San Pedro Manrique,Soria,San Pedro Manrique,Información
+186,186,Centro de Recepción de Visitantes de Soria,Soria,Soria,Información
+187,187,Oficina de Información Turística de Soria,Soria,Soria,
+188,188,Punto de Información Municipal de Soria,Soria,Soria,
+189,189,Oficina de Turismo de Vinuesa,Soria,Vinuesa,Información
+190,190,Oficina de Turismo de Alaejos,Valladolid,Alaejos,Información
+191,191,Oficina de Turismo de Alcazarén,Valladolid,Alcazarén,Información
+192,192,Oficina de Turismo de Becilla de Valderaduey,Valladolid,Becilla de Valderaduey,Información
+193,193,Oficina de Turismo de Cabezón de Pisuerga,Valladolid,Cabezón de Pisuerga,Información
+194,194,Oficina de Turismo de Campaspero,Valladolid,Campaspero,Información
+195,195,Oficina de Turismo de Castronuño,Valladolid,Castronuño,Información
+196,196,Oficina de Turismo de Cigales,Valladolid,Cigales,Información
+197,197,Oficina de Turismo de Cogeces del Monte,Valladolid,Cogeces del Monte,Información
+198,198,Oficina de Turismo de Cuenca de Campos,Valladolid,Cuenca de Campos,Información
+199,199,Oficina de Turismo de Curiel de Duero,Valladolid,Curiel de Duero,Información
+200,200,Oficina de Turismo de Fresno el Viejo,Valladolid,Fresno el Viejo,Información
+201,201,Oficina de Turismo de Fuensaldaña,Valladolid,Fuensaldaña,Información
+202,202,Oficina de Turismo de Íscar,Valladolid,Íscar,Información
+203,203,Oficina de Turismo de Laguna de Duero,Valladolid,Laguna de Duero,Información
+204,204,Oficina de Turismo de Mayorga,Valladolid,Mayorga,Información
+205,205,Oficina de Turismo de Medina del Campo,Valladolid,Medina del Campo,Información
+206,206,Oficina de Turismo de Medina de Rioseco,Valladolid,Medina de Rioseco,Información
+207,207,Oficina de Turismo de Mojados,Valladolid,Mojados,Información
+208,208,Oficina de Turismo de Montealegre,Valladolid,Montealegre de Campos,Información
+209,209,Oficina de Turismo de Mota del Marqués,Valladolid,Mota del Marqués,Información
+210,210,Oficina de Turismo de Mucientes,Valladolid,Mucientes,Información
+211,211,Oficina de Turismo de Nava del Rey,Valladolid,Nava del Rey,Información
+212,212,Oficina de Turismo de Olmedo,Valladolid,Olmedo,Información
+213,213,Oficina de Turismo de Pedrajas de San Esteban,Valladolid,Pedrajas de San Esteban (Municipio),Información
+214,214,Oficina de Turismo de Peñafiel,Valladolid,Peñafiel,Información
+215,215,Oficina de Turismo de Portillo,Valladolid,Portillo,Información
+216,216,Oficina de Turismo de Quintanilla de Onésimo,Valladolid,Quintanilla de Onésimo,Información
+217,217,Oficina de Turismo de Rueda,Valladolid,Rueda,Información
+218,218,Oficina de Turismo de San Bernardo,Valladolid,San Bernardo (Valbuena de Duero),Información
+219,219,Oficina de Turismo de San Cebrián de Mazote,Valladolid,San Cebrián de Mazote,Información
+220,220,Oficina de Turismo de San Miguel del Pino,Valladolid,San Miguel del Pino,Información
+221,221,Oficina de Turismo de La Santa Espina,Valladolid,La Santa Espina (Castromonte),Información
+222,222,Oficina de turismo de La Seca,Valladolid,La Seca,Información
+223,223,Oficina de Turismo de Serrada,Valladolid,Serrada,Información
+224,224,Oficina de Turismo de Simancas,Valladolid,Simancas,Información
+225,225,Oficina de Turismo de Tiedra,Valladolid,Tiedra,Información
+226,226,Oficina de Turismo de Tordehumos,Valladolid,Tordehumos,Información
+227,227,Oficina de Turismo de Tordesillas,Valladolid,Tordesillas,Información
+228,228,Oficina de Turismo de Torrelobatón,Valladolid,Torrelobatón,Información
+229,229,Oficina de Turismo de Traspinedo,Valladolid,Traspinedo,Información
+230,230,Oficina de Turismo de Trigueros del Valle,Valladolid,Trigueros del Valle,Información
+231,231,Oficina de Turismo de Tudela de Duero,Valladolid,Tudela de Duero,Información
+232,232,Oficina de Turismo de Urones de Castroponce,Valladolid,Urones de Castroponce,Información
+233,233,Oficina de Turismo de Urueña,Valladolid,Urueña,Información
+234,234,Oficina de Turismo de Valbuena de Duero,Valladolid,Valbuena de Duero,Información
+235,235,Oficina de Turismo de Valdestillas,Valladolid,Valdestillas,Información
+236,236,Oficina de Información Turística de Valladolid,Valladolid,Valladolid,Información
+237,237,Punto de Información Turística Palacio de Pimentel,Valladolid,Valladolid,
+238,238,Punto de Información Turística de San Benito,Valladolid,Valladolid,
+239,239,Punto de Información Turística. Estación de Trenes Valladolid- Campo Grande,Valladolid,Valladolid,
+240,240,Oficina de Turismo de Valoria la Buena,Valladolid,Valoria la Buena,Información
+241,241,Oficina de Turismo de Villabrágima,Valladolid,Villabrágima,Información
+242,242,Oficina de Turismo de Villagarcía de Campos,Valladolid,Villagarcía de Campos,Información
+243,243,Oficina de Turismo de Villalar de los Comuneros,Valladolid,Villalar de los Comuneros,Información
+244,244,Oficina de Turismo de Villalón de Campos,Valladolid,Villalón de Campos,Información
+245,245,Oficina de Turismo de Villanueva de Duero,Valladolid,Villanueva de Duero,Información
+246,246,Oficina de Turismo de Villanueva de la Condesa,Valladolid,Villanueva de la Condesa,Información
+247,247,Oficina de Turismo de Villaverde de Medina,Valladolid,Villaverde de Medina,Información
+248,248,Oficina de Turismo de Wamba,Valladolid,Wamba,Información
+249,249,Oficina de Turismo de Alcañices,Zamora,Alcañices,Información
+250,250,Oficina de Turismo de Benavente,Zamora,Benavente,Información
+251,251,Oficina de Turismo de Fermoselle,Zamora,Fermoselle,Información
+252,252,Oficina de Turismo de Puebla de Sanabria,Zamora,Puebla de Sanabria,Información
+253,253,Oficina de Turismo de El Puente de Sanabria,Zamora,El Puente (Galende),Información
+254,254,Oficina de Turismo de Rabanales,Zamora,Rabanales,Información
+255,255,Oficina de Turismo de Rihonor de Castilla,Zamora,Rihonor de Castilla (Pedralba de la Pradería),Información
+256,256,Oficina de Turismo de Rionegro del Puente,Zamora,Rionegro del Puente,Información
+257,257,Oficina de Turismo de Sampil (Ayto. de Robleda-Cervantes),Zamora,Robleda-Cervantes (Municipio),Información
+258,258,Oficina de Turismo de Toro,Zamora,Toro,Información
+259,259,Oficina de Turismo de Torregamones,Zamora,Torregamones,Información
+260,260,Oficina de Turismo de Villadepera,Zamora,Villadepera,Información
+261,261,Oficina de Turismo de Villardeciervos,Zamora,Villardeciervos,Información
+262,262,Oficina Municipal de Turismo de Zamora,Zamora,Zamora,Información
+263,263,Oficina de Información Turística de Zamora,Zamora,Zamora,
